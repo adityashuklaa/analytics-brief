@@ -1,0 +1,13 @@
+{
+  "recorded": false,
+  "task": "produce one weekly brief from a GA4 page export and a Search Console query export",
+  "recorded_by": "",
+  "recorded_on": "",
+  "method": "See bench/manual_protocol.md. Time each run end to end with a stopwatch, from opening the export to a brief you would send. Do not time a run you interrupted.",
+  "observations": [
+    {
+      "minutes": 0,
+      "note": "template row - delete it and add your own timed runs, then set recorded to true"
+    }
+  ]
+}
